@@ -1,8 +1,10 @@
 # Alan Teh — MyAlanteh
 
-**WordPress · CRM · Automation · PHP · Cloudflare**
+### Web Developer · WordPress · PHP · CRM Automation · Cloudflare
 
-I build, fix and maintain business websites and the systems around them — WordPress and Elementor sites, CRM and email automation, PHP/MySQL applications, hosting migrations and site maintenance. Based in Thailand, working remotely with English-speaking clients.
+> I build, fix and maintain business websites and the systems behind them — WordPress and Elementor sites, PHP/MySQL applications, CRM and email automation, hosting migrations and long-term site maintenance.
+
+Based in Thailand, working remotely with English-speaking clients. I care about reliable code, clear communication and documented handovers.
 
 🌐 **Website:** https://myalanteh.site
 🧰 **Services & quotes:** https://myalanteh.site/services
