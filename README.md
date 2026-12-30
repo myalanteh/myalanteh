@@ -2,7 +2,7 @@
 
 ### Web Developer · WordPress · PHP · CRM Automation · Cloudflare
 
-> I build, fix and maintain business websites and the systems behind them — WordPress and Elementor sites, PHP/MySQL applications, CRM and email automation, hosting migrations and long-term site maintenance.
+> PHP · WordPress · Cloudflare — I design, fix and maintain business websites and the systems behind them. MyAlanteh.
 
 Based in Thailand, working remotely with English-speaking clients. I care about reliable code, clear communication and documented handovers.
 
