@@ -1,16 +1,64 @@
-## Hi there 👋
+# Alan Teh — MyAlanteh
 
-<!--
-**myalanteh/myalanteh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**WordPress · CRM · Automation · PHP · Cloudflare**
 
-Here are some ideas to get you started:
+I build, fix and maintain business websites and the systems around them — WordPress and Elementor sites, CRM and email automation, PHP/MySQL applications, hosting migrations and site maintenance. Based in Thailand, working remotely with English-speaking clients.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Website:** https://myalanteh.site
+🧰 **Services & quotes:** https://myalanteh.site/services
+✉️ **Contact:** support@myalanteh.site
+
+---
+
+## What I do
+
+| Service | Typical work |
+| --- | --- |
+| **WordPress & Elementor websites** | New business sites, redesigns, page structure, forms, responsive layouts |
+| **WordPress troubleshooting** | Bugs, plugin/theme conflicts, white screens, broken layouts, speed issues |
+| **Website migration & hosting** | Moving sites between hosts (cPanel, DNS, Cloudflare), SSL, mail records |
+| **Maintenance & care** | Core/plugin updates, backups, security hardening, uptime checks |
+| **CRM & automation** | HubSpot setup, forms → CRM → email flows, Google Workspace, scheduling |
+| **Custom web features** | PHP/MySQL features, API integrations, custom forms and portals |
+| **Excel / Google Sheets systems** | Custom workbooks and reporting built to a workflow |
+
+---
+
+## Selected work
+
+| Repository | What it shows |
+| --- | --- |
+| [wordpress-elementor-portfolio](https://github.com/myalanteh/wordpress-elementor-portfolio) | WordPress + Elementor portfolio site build |
+| [wp-mockup-elite-stainless-steel](https://github.com/myalanteh/wp-mockup-elite-stainless-steel) | WooCommerce manufacturing site mockup with product catalogue and quote requests |
+| [wordpress-migration-assistant](https://github.com/myalanteh/wordpress-migration-assistant) | WordPress migration tooling |
+| [wordpress-maintenance-suite](https://github.com/myalanteh/wordpress-maintenance-suite) | Maintenance workflows for WordPress sites |
+| [wordpress-security-scanner](https://github.com/myalanteh/wordpress-security-scanner) | Security checks for WordPress installs |
+| [php-crm-system](https://github.com/myalanteh/php-crm-system) | PHP/MySQL CRM application |
+| [php-invoice-system](https://github.com/myalanteh/php-invoice-system) | PHP invoicing system |
+| [php-helpdesk-system](https://github.com/myalanteh/php-helpdesk-system) | PHP helpdesk / ticket system |
+| [gas-station-woocommerce](https://github.com/myalanteh/gas-station-woocommerce) | WooCommerce theme for a fuel station business |
+| [hotel-booking-system](https://github.com/myalanteh/hotel-booking-system) | Booking system sample |
+| [flutter-demo-booking-platform](https://github.com/myalanteh/flutter-demo-booking-platform) | Flutter booking demo |
+| [flutter-demo-expense-tracker](https://github.com/myalanteh/flutter-demo-expense-tracker) | Flutter expense tracker demo |
+
+More repositories: https://github.com/myalanteh?tab=repositories
+
+---
+
+## Tech I work with
+
+`WordPress` · `Elementor` · `WooCommerce` · `PHP` · `MySQL` · `HTML/CSS/JavaScript` · `Cloudflare` · `DNS` · `cPanel` · `HubSpot` · `Google Workspace` · `Flutter`
+
+---
+
+## Working with me
+
+1. Send a short brief through the form at **https://myalanteh.site/services**
+2. You get a scope and a fixed quote before any work starts (usually within 1–2 business days)
+3. Agreed milestones, delivery and handover
+
+Product templates for small businesses are also available at **https://myalanteh.site**.
+
+---
+
+<sub>Repositories are sample and production projects by Alan Teh (MyAlanteh). Unless a repository states otherwise, all rights are reserved by the author.</sub>
